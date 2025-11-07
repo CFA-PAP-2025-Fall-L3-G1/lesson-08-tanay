@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Lynn Schirmer for CFA 2023">
+    <title>Loop School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Loop School</h1>
+        <h3>Do some Math</h3>
+        <div class="math">
+            <p>Count to 10 and get a sum of the numbers</p>
+            <p id="count"></p>
+        </div>
+        <div class="math">
+            <p>Make a multiplication table</p>
+            <p id="multiply"></p>
+        </div>
+        <h3>You've been naughty!</h3>
+        <div class="punishment">
+            <p id="naughty"></p>
+        </div>
+        <h3>Homework</h3>
+        <div class="homework">
+            <p id="smiley"></p>
+        </div>
+    </main>
+    <script>
+        /* Exercise 1: while loop
+        Create a while loop to count to 10.
+        1. Select the p tag with id count and assign it a variable.
+        2. Create a variable: counterNum set its value to 1.
+        3. Create a while loop that runs until counterNum gets to 10.
+        Inside the loop, set the innerHTML of the p tag to show counterNum.
+        Increment counterNum!
+        */
+        /* Exercise 1.2
+        Show the sum total of the numbers between 1 and 10.
+        1. Above the while loop you just created, make a variable: sum
+        2. set its value to 0
+        3. Inside the while loop, make sum equal to itself plus counterNum
+        4. Outside and after the loop, show the total value of sum
+        */
+
+        /* Exercise 3  do while loop
+        Create a do while loop to calculate a multiplication table 
+        1. Select the p tag with id multiply and assign it a variable.
+        2. Create a variable to keep count of the number of times the code will be repeated, set its value to 1.
+        3. Create a variable for any number you want to be multiplied.
+        4. Inside the do statement, concatenate the variables inside a template literal to show the math calculation on the page. 
+        5. Increment the counter variable.
+        The while condition should be <= 10.
+        Use innerHTML and the line break tag <br /> when showing each calculation.
+        The while condition should set to repeat up to 10. */
+
+
+        /* Exercise 4-6 for loop
+        Exercise 4
+        Create a for loop that repeats the line: "I will not stick my chewing gum under my desk." 100 times.
+        1. Select the p tag with id naughty and assign it a variable
+        2. Create a for loop that repeats the line 100 times and show it on the page. Include the iteration variable so that your lines are numbered. */
+
+        /* Exercise 5
+        1. Practice the continue statement by stating "My hand is tired" at line 50 in the for loop. 
+        Use a conditional statement to check the value of your iteration variable, then insert the text and continue.
+        Make sure to put the conditional statement before the code that is repeated. */
+
+        /* Exercise 6
+        1. Edit the for loop again, after the first if statement:
+        Add a conditional statement that inserts the line:
+        I couldn't finish! at iteration 75 and break all iteration */
+    </script>
+</body>
+
+</html>
